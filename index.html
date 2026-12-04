@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PCSHM Group | Business management</title>
+<meta name="description" content="PCSHM Group manages and grows businesses, with the systems, tools and know-how to bring in more customers, more sales and more repeat business.">
+<link rel="canonical" href="https://pcshm.com/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="PCSHM Group | Business management">
+<meta property="og:description" content="We manage and grow businesses: more customers, more sales, more repeat business.">
+<meta property="og:url" content="https://pcshm.com/">
+<meta property="og:type" content="website">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@800&display=swap" rel="stylesheet">
+<style>
+:root{--page:#fff;--bg:#fff;--surface:#f6f7f9;--text:#111;--mut:#6b7078;--line:#e7e9ee;--on:#fff;--acc:#111;--glow:#eef0f3;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root[data-acc="green"]{--acc:#14432A;--glow:#e6efe9}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--page:#0b0c0e;--bg:#121315;--surface:#1a1c1f;--text:#f2f2f2;--mut:#9a9ea6;--line:#26292d;--on:#111;--acc:#f2f2f2;--glow:#23272d}}
+:root[data-theme="dark"]{--page:#0b0c0e;--bg:#121315;--surface:#1a1c1f;--text:#f2f2f2;--mut:#9a9ea6;--line:#26292d;--on:#111;--acc:#f2f2f2;--glow:#23272d}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--text);font:16px/1.55 Inter,system-ui,sans-serif}
+.sheet{max-width:1080px;margin:0 auto;background:var(--bg)}
+.w{padding:0 clamp(18px,5vw,56px)}
+nav{display:flex;align-items:center;justify-content:space-between;margin:18px clamp(14px,4vw,40px) 0;padding:10px 14px;border:1px solid var(--line);border-radius:18px;background:var(--bg)}
+.logo{font-weight:600;letter-spacing:.04em;font-size:18px}
+.links{display:flex;gap:22px;font-size:14px;color:var(--mut)}.links a{color:inherit;text-decoration:none}
+.btn{display:inline-block;background:var(--acc);color:var(--on);border-radius:999px;padding:11px 20px;font-size:14px;font-weight:500;text-decoration:none;border:0}
+.btn.l{background:var(--surface);color:var(--text);border:1px solid var(--line)}.btn.s{padding:8px 14px;font-size:13px}
+.hero{text-align:center;padding:64px 0 8px;background:radial-gradient(ellipse 70% 55% at 50% 100%,var(--glow),transparent)}
+h1{font-size:clamp(36px,7vw,64px);line-height:1.05;letter-spacing:-.035em;font-weight:500;margin:0 auto 14px;max-width:15ch}
+.hero p{color:var(--mut);max-width:50ch;margin:0 auto 22px}
+.cta{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.stage{display:flex;justify-content:center;align-items:flex-end;gap:14px;margin-top:44px;padding:0 10px;height:300px;overflow:hidden}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:16px;box-shadow:0 18px 40px -22px rgba(0,0,0,.28);text-align:left;font-size:13px}
+.card h4{margin:0 0 10px;font-size:13px;font-weight:600}.card small{color:var(--mut);font-size:11px}
+.c1{width:210px;transform:rotate(-5deg) translateY(30px)}.c2{width:250px;height:290px}.c3{width:210px;transform:rotate(5deg) translateY(30px)}
+.bar{display:flex;align-items:center;gap:8px;margin:8px 0;font-size:11px;color:var(--mut)}.bar b{flex:1;height:7px;border-radius:9px;background:var(--surface);position:relative;overflow:hidden}.bar b::after{content:"";position:absolute;inset:0;width:var(--v);background:var(--acc);border-radius:9px}
+.sc{font-size:34px;font-weight:500;letter-spacing:-.03em}
+.q{display:grid;grid-template-columns:1fr 1fr;gap:6px}.q div{background:var(--surface);border-radius:10px;padding:12px 6px;text-align:center;font-size:11px;color:var(--mut)}
+.row{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--line);font-size:12px}.row:last-child{border:0}
+.chips{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;padding:14px 0 8px}
+.chip{border:1px solid var(--line);border-radius:12px;padding:8px 14px;font-size:13px;background:var(--bg)}
+.lab{text-align:center;font-size:13px;color:var(--mut);padding-top:34px}
+.big{font-size:clamp(26px,4.6vw,42px);line-height:1.15;letter-spacing:-.03em;font-weight:500;text-align:center;max-width:22ch;margin:70px auto 20px}.big span{color:var(--mut)}
+.sec{padding:60px 0 8px}.sec h2{font-size:clamp(26px,4vw,36px);letter-spacing:-.03em;font-weight:500;text-align:center;margin:12px 0 6px}
+.sub{text-align:center;color:var(--mut);max-width:50ch;margin:0 auto 26px}
+.eye{text-align:center}.tag{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:12px;color:var(--mut)}
+.g3{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.box{background:var(--surface);border-radius:20px;padding:22px}.box h3{margin:0 0 6px;font-size:18px;font-weight:600;letter-spacing:-.01em}.box p{margin:0;color:var(--mut);font-size:14.5px}
+/* roadmap */
+.rmd{position:relative;aspect-ratio:1000/540;max-width:980px;margin:10px auto 0}
+.rmd svg{position:absolute;inset:0;width:100%;height:100%}
+.pin{position:absolute;transform:translate(-50%,-100%);width:190px;text-align:center}
+.pin .t{margin-bottom:10px}.pin h3{margin:0;font-size:16px;font-weight:600}.pin p{margin:2px 0 0;font-size:12.5px;color:var(--mut);line-height:1.4}
+.pin .n{width:44px;height:44px;margin:0 auto;border-radius:50%;background:var(--acc);color:var(--on);display:grid;place-items:center;font-weight:600;font-size:16px;box-shadow:0 8px 18px -8px rgba(0,0,0,.45)}
+.pin .st{width:2px;height:22px;background:var(--acc);margin:0 auto}
+.rmm{display:none}
+@media(max-width:700px){.rmd{display:none}.rmm{display:block;position:relative;padding-left:62px;margin-top:6px}.rmm::before{content:"";position:absolute;left:21px;top:20px;bottom:20px;width:2px;background:repeating-linear-gradient(var(--line) 0 8px,transparent 8px 14px)}
+.rmm .s{position:relative;margin-bottom:22px}.rmm .n{position:absolute;left:-62px;top:0;width:44px;height:44px;border-radius:50%;background:var(--acc);color:var(--on);display:grid;place-items:center;font-weight:600}.rmm h3{margin:0;font-size:17px}.rmm p{margin:2px 0 0;color:var(--mut);font-size:14px}}
+.prod{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.prod .box{display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.pl{display:flex;align-items:center;gap:10px;height:36px;margin-bottom:2px}.pl img{height:26px;width:auto;display:block}
+.pl .wm{font-weight:600;font-size:20px;letter-spacing:-.02em}.pl .cw{font-family:Manrope,Inter,sans-serif;font-weight:800;font-size:22px;letter-spacing:-.02em}
+.band{margin:60px 0 0;background:var(--acc);color:var(--on);border-radius:24px;padding:44px 24px;text-align:center}
+.band h2{margin:0 0 8px;font-size:clamp(26px,4vw,38px);letter-spacing:-.03em;font-weight:500}.band p{opacity:.8;margin:0 0 20px}.band .btn{background:var(--on);color:var(--acc)}
+footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:26px 0 30px;color:var(--mut);font-size:13px}
+.tg{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:4px;display:flex;gap:2px;box-shadow:0 8px 24px -10px rgba(0,0,0,.3);z-index:9}
+.tg button{border:0;background:transparent;color:var(--text);padding:7px 12px;border-radius:999px;font:inherit;font-size:12px;cursor:pointer}.tg button.on{background:var(--acc);color:var(--on)}
+@media(max-width:700px){.links{display:none}.stage{height:250px}.c1,.c3{display:none}.c2{width:min(280px,86%)}}
+</style></head><body>
+<div class="sheet">
+<nav><span class="logo">PCSHM</span><span class="links"><a href="#services">What we do</a><a href="#process">Approach</a><a href="#products">Tools</a><a href="#contact">Contact</a></span><a class="btn s" href="#contact">Get in touch</a></nav>
+
+<header class="hero w">
+<h1>Business management, made clear</h1>
+<p>PCSHM Group manages and grows businesses, with the systems, tools and know-how to bring in more customers, more sales and more repeat business.</p>
+<div class="cta"><a class="btn" href="#contact">Book a Growth Audit</a><a class="btn l" href="#services">See what we do</a></div>
+<div class="stage" aria-hidden="true">
+<div class="card c1"><h4>Product mix</h4><div class="q"><div>Stars</div><div>Workhorses</div><div>Puzzles</div><div>Laggards</div></div><small style="display:block;margin-top:10px">Example layout</small></div>
+<div class="card c2"><h4>Growth Audit</h4><div class="sc">72<small> / 100</small></div><div class="bar">Offer<b style="--v:78%"></b></div><div class="bar">Operations<b style="--v:58%"></b></div><div class="bar">Sales<b style="--v:84%"></b></div><div class="bar">Marketing<b style="--v:46%"></b></div><div class="bar">Customers<b style="--v:70%"></b></div><small>Example scorecard, not real data</small></div>
+<div class="card c3"><h4>Supplier scouting</h4><div class="row"><span>Supplier A</span><b>—</b></div><div class="row"><span>Supplier B</span><b>—</b></div><div class="row"><span>Supplier C</span><b>—</b></div><small style="display:block;margin-top:8px">Example comparison</small></div>
+</div>
+</header>
+
+<div class="w"><div class="lab">Works with</div>
+<div class="chips"><span class="chip">Hospitality</span><span class="chip">Retail</span><span class="chip">Services</span><span class="chip">Start-ups</span><span class="chip">Multi-site groups</span></div>
+<div class="big">Grow with systems that are <span>practical, measured and built to last.</span></div>
+
+<section class="sec" id="services"><div class="eye"><span class="tag">What we do</span></div><h2>Three ways we grow your business</h2><p class="sub">Start with an audit, then go deeper where it brings the most growth.</p>
+<div class="g3"><div class="box"><h3>Growth Audit</h3><p>A structured review of your offer, operations and sales that shows where growth is being missed and what to fix first.</p></div><div class="box"><h3>Menu &amp; Offer Engineering</h3><p>Shape what you sell around what customers want and what earns the most, so every product pulls its weight.</p></div><div class="box"><h3>Supplier Scouting</h3><p>Find and compare suppliers to improve quality, reliability and your margins.</p></div></div></section>
+
+<section class="sec" id="process"><div class="eye"><span class="tag">Our approach</span></div><h2>Four stages to growth</h2><p class="sub">A clear road from the first conversation to lasting results.</p>
+<div class="rmd" id="rmd">
+<svg viewBox="0 0 1000 540" preserveAspectRatio="none" aria-hidden="true"><path id="rp" d="M -20 500 C 140 500 220 410 380 420 S 560 400 640 320 S 800 290 1020 190" fill="none" stroke="var(--line)" stroke-width="54" stroke-linecap="round"/><path d="M -20 500 C 140 500 220 410 380 420 S 560 400 640 320 S 800 290 1020 190" fill="none" stroke="var(--surface)" stroke-width="46" stroke-linecap="round"/><path d="M -20 500 C 140 500 220 410 380 420 S 560 400 640 320 S 800 290 1020 190" fill="none" stroke="var(--mut)" stroke-opacity=".5" stroke-width="2" stroke-dasharray="9 11"/></svg>
+<div class="pin" data-f=".13"><div class="t"><h3>Intake</h3><p>We learn your business, goals and numbers.</p></div><div class="n">1</div><div class="st"></div></div>
+<div class="pin" data-f=".4"><div class="t"><h3>Diagnosis</h3><p>We find what is holding sales back and where the biggest opportunities are.</p></div><div class="n">2</div><div class="st"></div></div>
+<div class="pin" data-f=".66"><div class="t"><h3>Delivery</h3><p>You get a clear plan and the tools to put it to work.</p></div><div class="n">3</div><div class="st"></div></div>
+<div class="pin" data-f=".91"><div class="t"><h3>Follow-Through</h3><p>We track the results and keep growth going.</p></div><div class="n">4</div><div class="st"></div></div>
+</div>
+<div class="rmm"><div class="s"><div class="n">1</div><h3>Intake</h3><p>We learn your business, goals and numbers.</p></div><div class="s"><div class="n">2</div><h3>Diagnosis</h3><p>We find what is holding sales back and where the biggest opportunities are.</p></div><div class="s"><div class="n">3</div><h3>Delivery</h3><p>You get a clear plan and the tools to put it to work.</p></div><div class="s"><div class="n">4</div><h3>Follow-Through</h3><p>We track the results and keep growth going.</p></div></div>
+</section>
+
+<section class="sec" id="products"><div class="eye"><span class="tag">Our tools</span></div><h2>Software built under PCSHM</h2><p class="sub">Tools we built to help businesses run better and keep customers coming back.</p>
+<div class="prod"><div class="box"><div class="pl"><span class="cw">CLK-iN</span></div><p>Time and attendance, wages, scheduling and payroll for businesses with teams across one or many sites.</p><a class="btn l s" href="https://clk-in.co.za" target="_blank" rel="noopener">Visit CLK-iN</a></div><div class="box"><div class="pl"><img src="img/clkit-logo.png" alt="Clkit logo"><span class="wm">Clkit</span></div><p>Digital loyalty cards with stamps, streaks and rewards, so customers visit more often. No app download.</p><a class="btn l s" href="mailto:info@pcshm.com?subject=Clkit">Ask about Clkit</a></div></div></section>
+
+<section class="band" id="contact"><h2>Let’s grow your business</h2><p>Tell us about it and we will reply with next steps.</p><div class="cta"><a class="btn" id="bCall" href="tel:+27845271506">Call</a><a class="btn l" id="bMail" href="mailto:info@pcshm.com">Email</a></div></section>
+
+<footer><span>© PCSHM Group (Pacific Capital Stellar Holdings &amp; Management)<br>Reg. no. 2026/285773/07</span><span>10 Paddington Street, Diep River, Cape Town<br><a href="tel:+27845271506" style="color:inherit">084 527 1506</a> · <a href="mailto:info@pcshm.com" style="color:inherit">info@pcshm.com</a></span></footer></div>
+</div>
+<script>
+function place(){var box=document.getElementById('rmd'),p=document.getElementById('rp');if(!box||!p||!p.getTotalLength)return;var L=p.getTotalLength();box.querySelectorAll('.pin').forEach(function(el){var pt=p.getPointAtLength(L*parseFloat(el.dataset.f));el.style.left=(pt.x/10)+'%';el.style.top=(pt.y/540*100)+'%'})}
+place();addEventListener('resize',place);addEventListener('load',place);
+[['bCall','084 527 1506'],['bMail','info@pcshm.com']].forEach(function(x){var a=document.getElementById(x[0]);if(!a)return;a.addEventListener('click',function(ev){if(!a.dataset.on){ev.preventDefault();a.dataset.on='1';a.textContent=x[1]}})});
+</script>
+</body></html>
