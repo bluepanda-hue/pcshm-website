@@ -1,2 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://pcshm.com/</loc></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://pcshm.com/</loc></url>
+<url><loc>https://pcshm.com/clk-in.html</loc></url>
+<url><loc>https://pcshm.com/clkit.html</loc></url>
+<url><loc>https://pcshm.com/privacy.html</loc></url>
+</urlset>

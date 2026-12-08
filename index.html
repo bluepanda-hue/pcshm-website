@@ -4,18 +4,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>PCSHM Group | Business management</title>
 <meta name="description" content="PCSHM Group manages and grows businesses, with the systems, tools and know-how to bring in more customers, more sales and more repeat business.">
-<link rel="canonical" href="https://pcshm.com/">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:title" content="PCSHM Group | Business management">
 <meta property="og:description" content="We manage and grow businesses: more customers, more sales, more repeat business.">
 <meta property="og:url" content="https://pcshm.com/">
 <meta property="og:type" content="website">
+<link rel="canonical" href="https://pcshm.com/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@800&display=swap" rel="stylesheet">
 <style>
 :root{--page:#fff;--bg:#fff;--surface:#f6f7f9;--text:#111;--mut:#6b7078;--line:#e7e9ee;--on:#fff;--acc:#111;--glow:#eef0f3;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-:root[data-acc="green"]{--acc:#14432A;--glow:#e6efe9}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--page:#0b0c0e;--bg:#121315;--surface:#1a1c1f;--text:#f2f2f2;--mut:#9a9ea6;--line:#26292d;--on:#111;--acc:#f2f2f2;--glow:#23272d}}
-:root[data-theme="dark"]{--page:#0b0c0e;--bg:#121315;--surface:#1a1c1f;--text:#f2f2f2;--mut:#9a9ea6;--line:#26292d;--on:#111;--acc:#f2f2f2;--glow:#23272d}
 html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
 *{box-sizing:border-box}
 body{margin:0;background:var(--page);color:var(--text);font:16px/1.55 Inter,system-ui,sans-serif}
@@ -26,7 +23,7 @@ nav{display:flex;align-items:center;justify-content:space-between;margin:18px cl
 .links{display:flex;gap:22px;font-size:14px;color:var(--mut)}.links a{color:inherit;text-decoration:none}
 .btn{display:inline-block;background:var(--acc);color:var(--on);border-radius:999px;padding:11px 20px;font-size:14px;font-weight:500;text-decoration:none;border:0}
 .btn.l{background:var(--surface);color:var(--text);border:1px solid var(--line)}.btn.s{padding:8px 14px;font-size:13px}
-.hero{text-align:center;padding:64px 0 8px;background:radial-gradient(ellipse 70% 55% at 50% 100%,var(--glow),transparent)}
+.hero{text-align:center;padding:64px clamp(18px,5vw,56px) 8px;background:radial-gradient(ellipse 70% 55% at 50% 100%,var(--glow),transparent)}
 h1{font-size:clamp(36px,7vw,64px);line-height:1.05;letter-spacing:-.035em;font-weight:500;margin:0 auto 14px;max-width:15ch}
 .hero p{color:var(--mut);max-width:50ch;margin:0 auto 22px}
 .cta{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
@@ -47,7 +44,6 @@ h1{font-size:clamp(36px,7vw,64px);line-height:1.05;letter-spacing:-.035em;font-w
 .eye{text-align:center}.tag{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:12px;color:var(--mut)}
 .g3{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
 .box{background:var(--surface);border-radius:20px;padding:22px}.box h3{margin:0 0 6px;font-size:18px;font-weight:600;letter-spacing:-.01em}.box p{margin:0;color:var(--mut);font-size:14.5px}
-/* roadmap */
 .rmd{position:relative;aspect-ratio:1000/540;max-width:980px;margin:10px auto 0}
 .rmd svg{position:absolute;inset:0;width:100%;height:100%}
 .pin{position:absolute;transform:translate(-50%,-100%);width:190px;text-align:center}
@@ -59,13 +55,11 @@ h1{font-size:clamp(36px,7vw,64px);line-height:1.05;letter-spacing:-.035em;font-w
 .rmm .s{position:relative;margin-bottom:22px}.rmm .n{position:absolute;left:-62px;top:0;width:44px;height:44px;border-radius:50%;background:var(--acc);color:var(--on);display:grid;place-items:center;font-weight:600}.rmm h3{margin:0;font-size:17px}.rmm p{margin:2px 0 0;color:var(--mut);font-size:14px}}
 .prod{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
 .prod .box{display:flex;flex-direction:column;gap:10px;align-items:flex-start}
-.pl{display:flex;align-items:center;gap:10px;height:36px;margin-bottom:2px}.pl img{height:26px;width:auto;display:block}
+.pl{display:flex;align-items:center;gap:10px;height:36px;margin-bottom:2px}
 .pl .wm{font-weight:600;font-size:20px;letter-spacing:-.02em}.pl .cw{font-family:Manrope,Inter,sans-serif;font-weight:800;font-size:22px;letter-spacing:-.02em}
 .band{margin:60px 0 0;background:var(--acc);color:var(--on);border-radius:24px;padding:44px 24px;text-align:center}
 .band h2{margin:0 0 8px;font-size:clamp(26px,4vw,38px);letter-spacing:-.03em;font-weight:500}.band p{opacity:.8;margin:0 0 20px}.band .btn{background:var(--on);color:var(--acc)}
 footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:26px 0 30px;color:var(--mut);font-size:13px}
-.tg{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:4px;display:flex;gap:2px;box-shadow:0 8px 24px -10px rgba(0,0,0,.3);z-index:9}
-.tg button{border:0;background:transparent;color:var(--text);padding:7px 12px;border-radius:999px;font:inherit;font-size:12px;cursor:pointer}.tg button.on{background:var(--acc);color:var(--on)}
 @media(max-width:700px){.links{display:none}.stage{height:250px}.c1,.c3{display:none}.c2{width:min(280px,86%)}}
 </style></head><body>
 <div class="sheet">
@@ -101,11 +95,14 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;paddin
 </section>
 
 <section class="sec" id="products"><div class="eye"><span class="tag">Our tools</span></div><h2>Software built under PCSHM</h2><p class="sub">Tools we built to help businesses run better and keep customers coming back.</p>
-<div class="prod"><div class="box"><div class="pl"><span class="cw">CLK-iN</span></div><p>Time and attendance, wages, scheduling and payroll for businesses with teams across one or many sites.</p><a class="btn l s" href="https://clk-in.co.za" target="_blank" rel="noopener">Visit CLK-iN</a></div><div class="box"><div class="pl"><img src="img/clkit-logo.png" alt="Clkit logo"><span class="wm">Clkit</span></div><p>Digital loyalty cards with stamps, streaks and rewards, so customers visit more often. No app download.</p><a class="btn l s" href="mailto:info@pcshm.com?subject=Clkit">Ask about Clkit</a></div></div></section>
+<div class="prod">
+<div class="box"><div class="pl"><span class="cw">CLK-iN</span></div><p>Time and attendance, wages, scheduling and payroll for businesses with teams across one or many sites.</p><a class="btn l s" href="clk-in.html">Learn more</a></div>
+<div class="box"><div class="pl"><svg width="36" height="18" viewBox="40 150 430 210" fill="none" aria-hidden="true"><path d="M70 183L156 330L256 181L305 297L388 217L441 272" stroke="#B93A0A" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/><g fill="#B93A0A"><circle cx="70" cy="183" r="21"/><circle cx="156" cy="330" r="21"/><circle cx="256" cy="181" r="21"/><circle cx="305" cy="297" r="21"/><circle cx="388" cy="217" r="19"/><circle cx="441" cy="272" r="21"/></g></svg><span class="cw">Clkit</span></div><p>Digital loyalty cards with stamps, streaks and rewards, so customers visit more often. No app download.</p><a class="btn l s" href="clkit.html">Learn more</a></div>
+</div></section>
 
 <section class="band" id="contact"><h2>Let’s grow your business</h2><p>Tell us about it and we will reply with next steps.</p><div class="cta"><a class="btn" id="bCall" href="tel:+27845271506">Call</a><a class="btn l" id="bMail" href="mailto:info@pcshm.com">Email</a></div></section>
 
-<footer><span>© PCSHM Group (Pacific Capital Stellar Holdings &amp; Management)<br>Reg. no. 2026/285773/07</span><span>10 Paddington Street, Diep River, Cape Town<br><a href="tel:+27845271506" style="color:inherit">084 527 1506</a> · <a href="mailto:info@pcshm.com" style="color:inherit">info@pcshm.com</a></span></footer></div>
+<footer><span>© PCSHM Group (Pacific Capital Stellar Holdings &amp; Management)<br>Reg. no. 2026/285773/07<br><a href="privacy.html" style="color:inherit">Privacy and data protection</a></span><span>10 Paddington Street, Diep River, Cape Town<br><a href="tel:+27845271506" style="color:inherit">084 527 1506</a> · <a href="mailto:info@pcshm.com" style="color:inherit">info@pcshm.com</a></span></footer></div>
 </div>
 <script>
 function place(){var box=document.getElementById('rmd'),p=document.getElementById('rp');if(!box||!p||!p.getTotalLength)return;var L=p.getTotalLength();box.querySelectorAll('.pin').forEach(function(el){var pt=p.getPointAtLength(L*parseFloat(el.dataset.f));el.style.left=(pt.x/10)+'%';el.style.top=(pt.y/540*100)+'%'})}
